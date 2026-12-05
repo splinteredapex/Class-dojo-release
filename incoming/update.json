@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.6",
+  "versionCode": 6,
+  "sourceSha": "04f08476610482c07b32f2fb9c27714a2b5c6b67",
+  "notes": "First release of Calm Dojo.\n\n• One calm feed: every post tagged Critical, About your child, Event or Info\n• Swipe right to mark important, left to clear (with Undo); sort by priority or newest\n• To do: things to bring, forms, payments and replies pulled out of posts, with due dates\n• Timeline: every date mentioned in posts, with Add to calendar\n• Notifications per category: Instant, Daily digest or Off, with quiet hours\n• ClassDojo promo posts hidden"
+}
