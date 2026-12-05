@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.CalmDojo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <color name="bg">#F7F5F2</color>
+    <color name="sage">#5B7F6B</color>
+</resources>
