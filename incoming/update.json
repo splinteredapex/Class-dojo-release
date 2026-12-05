@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 8,
-  "sourceSha": "dd3ee511238f3be0af6a71ffa2f85820563f9fa6",
-  "notes": "• App is now 2.9 MB instead of 22.5 MB\n• Login screen explains that Google sign-in is blocked inside apps, and how to use email and password instead"
+  "versionName": "1.0.9",
+  "versionCode": 9,
+  "sourceSha": "b991497d7dc473a543a4ad16744b0e7ece9ba27e",
+  "notes": "• New floating pill navigation bar\n• Header stays put while you scroll\n• Accent borders on the header and navigation"
 }
